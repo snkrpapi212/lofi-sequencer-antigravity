@@ -16,7 +16,7 @@ import {
 const Sequencer = () => {
   const [pattern, setPattern] = useState(() => {
     const saved = localStorage.getItem('lofi-sequencer-pattern');
-    return saved ? JSON.parse(saved) : { ...LOFI_PRESET };
+    return saved ? JSON.parse(saved) : { ...INITIAL_PATTERN };
   });
   
   const [isPlaying, setIsPlaying] = useState(false);
