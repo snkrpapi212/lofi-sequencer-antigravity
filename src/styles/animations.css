@@ -1,0 +1,17 @@
+@keyframes purple-glow {
+  from {
+    box-shadow: 0 0 5px #a855f7;
+  }
+  to {
+    box-shadow: 0 0 15px #a855f7;
+  }
+}
+
+@keyframes rain {
+  from {
+    transform: translateY(-100vh);
+  }
+  to {
+    transform: translateY(100vh);
+  }
+}
